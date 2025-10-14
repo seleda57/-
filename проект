@@ -1,0 +1,49 @@
+index.html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контактакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+    <header>
+        <nav>
+            <a href="#">Главная</a>
+            <a href="#">О компании</a>
+            <a href="#">Контакты</a>
+        </nav>
+    </header>
+
+    <img class="lil-cat" src="https://memi.klev.club/uploads/posts/2024-04/memi-klev-club-d58s-p-memi-kot-krutitsya-12.jpg" alt="Логотип" class="logo">
+
+    <main>
+        <h1>Свяжитесь с нами</h1>
+        <form>
+            <div class="f">
+                <input type="text" id="name" name="name" placeholder="Имя" required>
+                <input type="text" id="surname" name="surname" placeholder="Фамилия" required>
+            </div>
+            <input type="email" id="email" name="email" placeholder="Email" required>
+            <textarea id="message" name="message" placeholder="Сообщение" required></textarea>
+            <button type="submit">Отправить</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2025 Мой Сайт</p>
+    </footer>
+    <p class="d">дополнительная информация</p>
+    <a href="https://youtu.be/s6D17UJLyJA" target="_blank" rel="noopener noreferrer">
+        <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs97mszwoSK37F59l5vxgnnJbK8X4z6vfr5w&s" alt = "картинка" title="нажмииии наа меняяя">
+
+    </a>
+
+
+    
+
+</body>
+</html>
